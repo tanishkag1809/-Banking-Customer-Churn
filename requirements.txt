@@ -1,0 +1,2 @@
+# Core dependency for the reproducible CSV / SQL analysis.
+scipy>=1.11,<2
